@@ -1,0 +1,14 @@
+{
+  "name": "telegram-bot-server",
+  "version": "1.0.0",
+  "description": "Simple Telegram bot using node-telegram-bot-api and Express",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-telegram-bot-api": "^0.61.0"
+  }
+}
